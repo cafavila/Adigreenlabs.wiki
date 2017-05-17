@@ -5,3 +5,4 @@ Porque es necesario tener nuevas y mas opciones de reutilizacion de los desechos
 En esta primera etapa desarrollaremos una plataforma donde se entregue información y tips de como reutilizar elementos que botaremos o transformaremos en desechos.
 
 # How?
+En contruccion
